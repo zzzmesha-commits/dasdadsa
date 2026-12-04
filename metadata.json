@@ -1,0 +1,6 @@
+{
+  "name": "Fuego. — Manila Streetwear Storefront",
+  "description": "Independent streetwear storefront featuring seasonal drops, cut-and-sew essentials, editorial lookbooks, and local COD checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
